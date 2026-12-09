@@ -1,0 +1,22 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Django's default database (this project does not use it)
+db.sqlite3
+
+# Runtime data: keep the folders, ignore their contents
+db/*
+!db/.gitkeep
+out/*
+!out/.gitkeep
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
